@@ -1,8 +1,14 @@
 # Countries API
 
+[Русская версия ↓](#на-русском)
+
 An ASP.NET Core learning API for managing country records with PostgreSQL and Entity Framework Core.
 
-## Existing report
+## На русском
+
+Учебный API для управления записями о странах на ASP.NET Core, PostgreSQL и Entity Framework Core. Ниже сохранён исходный отчёт со скриншотами.
+
+### Existing report / Исходный отчёт
 
 # CountriesAPI
 
