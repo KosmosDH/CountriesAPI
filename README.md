@@ -1,3 +1,9 @@
+# Countries API
+
+An ASP.NET Core learning API for managing country records with PostgreSQL and Entity Framework Core.
+
+## Existing report
+
 # CountriesAPI
 
 https://kosmoshd.bsite.net/api/ - ссылка на сайт
